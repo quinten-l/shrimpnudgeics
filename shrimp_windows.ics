@@ -7,7 +7,7 @@ DTSTAMP:20261204T041500Z
 DTSTART:20261204T041500Z
 DTEND:20261204T061500Z
 SUMMARY:🦐 Shrimping window
-DESCRIPTION:Low tide at 07:15 height -0.49m\nAir temp: 7.3°C\nWater temp: 8.8°C\nWind: 5.1 m/s @ 112°\nWave height: 0.34 m\nCloud cover: 100%\nPast 48h wind avg: 8.24 m/s
+DESCRIPTION:Low tide at 07:15 height -0.49m\nAir temp: 7.7°C\nWater temp: 8.6°C\nWind: 5.4 m/s @ 112°\nWave height: 0.35 m\nCloud cover: 100%\nPast 48h wind avg: 8.07 m/s
 END:VEVENT
 BEGIN:VEVENT
 UID:shrimp-2@shrimpnudge
@@ -15,7 +15,7 @@ DTSTAMP:20261205T051500Z
 DTSTART:20261205T051500Z
 DTEND:20261205T071500Z
 SUMMARY:🦐 Shrimping window
-DESCRIPTION:Low tide at 08:15 height -0.53m\nAir temp: 6.6°C\nWater temp: 8.7°C\nWind: 4.0 m/s @ 134°\nWave height: 0.22 m\nCloud cover: 99%\nPast 48h wind avg: 5.24 m/s
+DESCRIPTION:Low tide at 08:15 height -0.53m\nAir temp: 6.9°C\nWater temp: 8.5°C\nWind: 4.8 m/s @ 137°\nWave height: 0.22 m\nCloud cover: 100%\nPast 48h wind avg: 4.97 m/s
 END:VEVENT
 BEGIN:VEVENT
 UID:shrimp-3@shrimpnudge
@@ -23,7 +23,7 @@ DTSTAMP:20261206T061000Z
 DTSTART:20261206T061000Z
 DTEND:20261206T081000Z
 SUMMARY:🦐 Shrimping window
-DESCRIPTION:Low tide at 09:10 height -0.55m\nAir temp: 1.8°C\nWater temp: 8.6°C\nWind: 2.0 m/s @ 73°\nWave height: 0.11 m\nCloud cover: 100%\nPast 48h wind avg: 2.92 m/s
+DESCRIPTION:Low tide at 09:10 height -0.55m\nAir temp: 6.8°C\nWater temp: 8.5°C\nWind: 1.6 m/s @ 179°\nWave height: 0.10 m\nCloud cover: 77%\nPast 48h wind avg: 3.10 m/s
 END:VEVENT
 BEGIN:VEVENT
 UID:shrimp-4@shrimpnudge
@@ -31,14 +31,6 @@ DTSTAMP:20261207T065700Z
 DTSTART:20261207T065700Z
 DTEND:20261207T085700Z
 SUMMARY:🦐 Shrimping window
-DESCRIPTION:Low tide at 09:57 height -0.56m\nAir temp: -0.1°C\nWater temp: 8.5°C\nWind: 1.9 m/s @ 113°\nWave height: 0.37 m\nCloud cover: 15%\nPast 48h wind avg: 1.86 m/s
-END:VEVENT
-BEGIN:VEVENT
-UID:shrimp-5@shrimpnudge
-DTSTAMP:20261208T073800Z
-DTSTART:20261208T073800Z
-DTEND:20261208T093800Z
-SUMMARY:🦐 Shrimping window
-DESCRIPTION:Low tide at 10:38 height -0.56m\nAir temp: 7.7°C\nWater temp: 8.5°C\nWind: 3.7 m/s @ 183°\nWave height: 0.29 m\nCloud cover: 100%\nPast 48h wind avg: 2.08 m/s
+DESCRIPTION:Low tide at 09:57 height -0.56m\nAir temp: 4.3°C\nWater temp: 8.4°C\nWind: 1.3 m/s @ 158°\nWave height: 0.14 m\nCloud cover: 20%\nPast 48h wind avg: 1.81 m/s
 END:VEVENT
 END:VCALENDAR
