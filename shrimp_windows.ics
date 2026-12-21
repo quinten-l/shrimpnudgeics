@@ -3,26 +3,10 @@ VERSION:2.0
 PRODID:-//ShrimpNudge//EN
 BEGIN:VEVENT
 UID:shrimp-1@shrimpnudge
-DTSTAMP:20261220T140000Z
-DTSTART:20261220T140000Z
-DTEND:20261220T160000Z
-SUMMARY:🦐 Shrimping window
-DESCRIPTION:Low tide at 17:00 height -0.43m\nAir temp: 8.3°C\nWater temp: 8.7°C\nWind: 4.0 m/s @ 107°\nWave height: 0.17 m\nCloud cover: 100%\nPast 48h wind avg: 9.44 m/s
-END:VEVENT
-BEGIN:VEVENT
-UID:shrimp-2@shrimpnudge
-DTSTAMP:20261220T163200Z
-DTSTART:20261220T163200Z
-DTEND:20261220T183200Z
-SUMMARY:🦐 Shrimping window
-DESCRIPTION:Low tide at 19:32 height -0.57m\nAir temp: 8.2°C\nWater temp: 8.7°C\nWind: 3.5 m/s @ 87°\nWave height: 0.17 m\nCloud cover: 100%\nPast 48h wind avg: 9.23 m/s
-END:VEVENT
-BEGIN:VEVENT
-UID:shrimp-3@shrimpnudge
 DTSTAMP:20261221T051400Z
 DTSTART:20261221T051400Z
 DTEND:20261221T071400Z
 SUMMARY:🦐 Shrimping window
-DESCRIPTION:Low tide at 08:14 height -0.36m\nAir temp: 8.8°C\nWater temp: 8.6°C\nWind: 3.6 m/s @ 297°\nWave height: 0.23 m\nCloud cover: 97%\nPast 48h wind avg: 6.82 m/s
+DESCRIPTION:Low tide at 08:14 height -0.36m\nAir temp: 8.7°C\nWater temp: 8.7°C\nWind: 1.9 m/s @ 230°\nWave height: 0.15 m\nCloud cover: 75%\nPast 48h wind avg: 6.99 m/s
 END:VEVENT
 END:VCALENDAR
