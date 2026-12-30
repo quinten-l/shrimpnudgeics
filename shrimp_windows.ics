@@ -1,5 +1,12 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//ShrimpNudge//EN
-
+BEGIN:VEVENT
+UID:shrimp-1@shrimpnudge
+DTSTAMP:20270105T061000Z
+DTSTART:20270105T061000Z
+DTEND:20270105T081000Z
+SUMMARY:🦐 Shrimping window
+DESCRIPTION:Low tide at 09:10 height -0.57m\nAir temp: 2.9°C\nWater temp: 8.3°C\nWind: 4.6 m/s @ 79°\nWave height: 0.60 m\nCloud cover: 100%\nPast 48h wind avg: 4.41 m/s
+END:VEVENT
 END:VCALENDAR
